@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/logo.webp" alt="Logo do OdontoGest" width="500">
+</p>
+
 # Introdução: OdontoGest
 
 O OdontoGest é um sistema web de apoio à rotina de consultórios odontológicos. Ele reúne o cadastro de pacientes, a anamnese, a agenda, os planos de tratamento, o controle de pagamentos, a emissão de documentos em PDF e os alertas de retorno.
