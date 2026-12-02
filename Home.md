@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.webp" alt="Logo do OdontoGest" width="500">
+  <img src="images/logo.png" alt="Logo do OdontoGest" width="500">
 </p>
 
 # Introdução: OdontoGest
